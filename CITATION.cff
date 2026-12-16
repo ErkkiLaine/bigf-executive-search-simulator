@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "BIGF Executive Search & Runtime Simulator"
+message: "If you use this interactive simulator or reference its deterministic control-plane visualizations, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Laine"
+    given-names: "Erkki"
+    orcid: "https://orcid.org/0009-0006-7006-9833"
+repository-code: "https://github.com/ErkkiLaine/bigf-executive-search-simulator"
+url: "https://erkkilaine.github.io/bigf-executive-search-simulator/"
+license: "CC-BY-NC-4.0"
+version: "3.0.0"
+date-released: "2026-12-16"
+keywords:
+  - "Business Impact Governance Framework"
+  - "BIGF"
+  - "GRC"
+  - "Deterministic Governance"
+  - "Runtime Control-Plane"
+  - "Simulation"
